@@ -1,0 +1,3 @@
+OpenAPI documents are not limited to a single file.  The complete description of an API may span many physical files.  The OpenAPI description itself can be spread over multiple files to either keep file sizes small, or enable the re-use of descriptions across different APIs.  Other files that contain data related to the API description may be referenced via URLs in the OpenAPI descriptions. These files could contain example payloads, license documents, related documentation and other non-OAS documents.
+
+The `OpenApiWorkspace` class is used to hold a collection of related documents.
