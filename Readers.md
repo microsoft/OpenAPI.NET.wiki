@@ -1,0 +1,4 @@
+- string reader
+- stream reader
+- text reader
+- reader settings
