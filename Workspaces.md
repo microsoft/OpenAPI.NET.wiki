@@ -4,10 +4,11 @@ The `OpenApiWorkspace` class is used to hold a collection of related documents.
 
 The design of the API surface area for this feature is ongoing and there are a number of open questions.
 
-- Should a workspace have a single "root" document?
+- Should a workspace have a single "root" document?  I believe the answer is no.  A workspace should be able to hold API descriptions for multiple APIs that share common components.
 - Should workspaces be created implicitly when reading a "root" document but with external reference resolution enabled?
 - Should reference resolution occur when adding a document to a workspace? (I think not, because you could add references to a document after adding it to a workspace)
-- If you load a second OpenApiWorkspace, can it be loaded into the same workspace?
+- If you read a second OpenApiDocument, can it be loaded into the same workspace?  I think this would be a multi step process.  Use a reader to load a document without resolving external references, then add it to the workspace.
+- What happens to a document that is associated to a workspace when someone tries to add it to another workspace?
 
 
 ## Requirements
@@ -17,4 +18,6 @@ The design of the API surface area for this feature is ongoing and there are a n
 - We should be able to persist the OpenApiWorkspace to a set of files
 - We should be able to inline the external references to OAS descriptions into a single file.
 - We should be able to package all the OpenApiWorkspace into a single combined package (e.g. a zip file, or a multipart document)
+- Loading of streams should be limited to the OpenApi.Reader project.  The OpenApiWorkspace class should do zero IO.
+
 
