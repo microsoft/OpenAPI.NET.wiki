@@ -39,6 +39,8 @@ var document = new OpenApiDocument
 ## Reading and writing a OpenAPI description
 
 ```csharp
+// using Microsoft.OpenApi.Extensions; // Required for the .Serialize method
+
 var httpClient = new HttpClient
 {
     BaseAddress = new Uri("https://raw.githubusercontent.com/OAI/OpenAPI-Specification/")
