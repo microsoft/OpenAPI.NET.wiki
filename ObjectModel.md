@@ -5,8 +5,9 @@ The object model in OpenAPI.NET works a little differently than many other .NET 
 ## Construction
 
 ## References
-Unresolved references vs resolved references.
-Inlining references
-Local vs External references
+
+- Unresolved references vs resolved references.
+- Inlining references
+- Local vs External references
 
 ## Extensions
