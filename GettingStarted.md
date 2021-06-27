@@ -1,3 +1,4 @@
+The OpenAPI.NET library is a document object model (DOM) for an OpenAPI description document.  It provides a set of classes for constructing semantically valid descriptions of HTTP APIs.  The library also includes a writer for serializing the DOM into JSON or YAML in either OpenAPI v3 or V2 format.
 
 ## Creating an OpenAPI Document
 
