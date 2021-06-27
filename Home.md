@@ -11,4 +11,4 @@ Welcome to the OpenAPI.NET wiki!
   - [Validation](Validation)
   - [Reference Resolution](ReferenceResolution)
 - [Workspaces](Workspaces)
-- [Development Process](DevProcess)
+- [Development Process](Development Process)
